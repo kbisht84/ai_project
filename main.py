@@ -25,5 +25,4 @@ def main():
         print(content.usage_metadata.prompt_token_count)
         print(content.usage_metadata.candidates_token_count)
 
-print(get_files_info("calculator", "pkg"))        
-# main()
+main()
